@@ -1,0 +1,90 @@
+:root {
+      --primary-color: var(--color-green-700);
+}
+
+.form{
+      box-shadow: 0px 2px 3px #0068a8a8;
+}
+
+::-webkit-scrollbar {
+      width: 0px;
+}
+
+.bg-primary {
+      background: var(--primary-color);
+}
+
+input:focus {
+      box-shadow: 0px 0px 5px #0068a8a8;
+}
+
+input:invalid {
+      animation: shake 0.3s forwards;
+      border: 2px solid var(--color-red-500);
+}
+
+.shake {
+      animation: shake 0.3s forwards;
+      border: 2px solid var(--color-red-500);
+}
+
+
+@keyframes shake {
+      0% {
+            transform: translateX(-8px)
+      }
+
+      25% {
+         transform: translateX(8px);
+      }
+      50% {
+         transform: translateX(-8px);
+      }
+      100% {
+         transform: translateX(0px);
+      }
+}
+
+label {
+      color: var(--color-gray-400);
+}
+
+
+.animate-alert {
+      animation: alertPop 0.3s ease;
+}
+
+/* logout alert */
+@keyframes alertPop {
+      0% {
+            transform: scale(0.8);
+            opacity: 0;
+      }
+
+      100% {
+            transform: scale(1);
+            opacity: 1;
+      }
+}
+
+.animate-alert {
+      animation: alertPop 0.3s ease;
+}
+
+@keyframes slideIn {
+      from {
+            transform: translateX(-100%);
+      }
+
+      to {
+            transform: translateX(0);
+      }
+}
+
+.animate-slide-in {
+      animation: slideIn 0.3s ease forwards;
+}
+
+button {
+      cursor: pointer !important;
+}
